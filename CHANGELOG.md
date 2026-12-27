@@ -1,11 +1,12 @@
 # Changelog Lunari
 
-## v0.0.05 — 2026-12-27 11:52 UTC
+## v0.0.06 — 2026-12-27 12:07 UTC
 - Add files via upload
 
 # Changelog
 
-## Patch v5 — Widget 2×1, Hari Besar Kelenteng (3 Kwan Im) & Ikon 3D 90%
-- **Widget 2×1 Baru**: Kiri panel merah crimson menampilkan tanggal **Masehi**, kanan panel emas hangat menampilkan tanggal **Imlek Hokkien**. Ketuk widget untuk langsung membuka Lunari.
-- **Hari Besar Kelenteng Lengkap**: Menambahkan **3 Hari Besar Dewi Kwan Im** (`2-19` Kelahiran, `6-19` Pencerahan, `9-19` Parinirvana) serta `Cai Shen` (`1-5`), `Hok Tek Ceng Sin / Tho Te Kong` (`2-2`), `Hian Thian Siang Te` (`3-3`), `Mak Co` (`3-23`), `Kwan Kong` (`6-24`), dan `Lo Tjia` (`9-9`) lengkap dengan penjelasan di pop-up emas.
-- **Ikon 3D Diperbesar (90%)**: Seluruh 31 ikon dinamis (`1`–`31`) diperbesar bagian bingkai kalender dan angkanya hingga mengisi ±90% area ikon agar lebih besar, tegas, dan terbaca jelas.
+## Patch v6 — Fix Auto-Updater Real-Time, Status Bar Crimson & Card Masehi Opsi B
+- **Fix Auto-Updater (`AppUpdater.kt`)**: Membaca langsung dari **GitHub Releases API** (`releases/latest`) sehingga bebas cache CDN `raw.githubusercontent.com` yang sempat tertahan di `v0.0.04` (fallback ke `version.json` tetap aktif). Pesan toast juga menampilkan versi terpasang asli (`v0.0.05`, dst.).
+- **Status Bar Menyatu Crimson**: Warna *status bar* atas otomatis mengikuti merah crimson hero (`#88101A` terang / `#7D1922` gelap) dengan ikon putih, plus *navigation bar* bawah serasi.
+- **Card Masehi Opsi B (Tinggi Seimbang)**: Tinggi kartu kiri & kanan sama persis (`IntrinsicSize.Max`), ukuran font asli dipertahankan, ditambah garis tipis dan ringkasan **Hari • Pekan ke-X** serta **Hari ke-Y dari Z**.
+- **Menu Bawah Serasi**: Indikator aktif `Beranda` / `Konverter` / `Pengaturan` diganti dari ungu bawaan ke merah crimson lembut (terang) / *soft rose* (gelap).
