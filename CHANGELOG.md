@@ -1,12 +1,10 @@
 # Changelog Lunari
 
-## v0.0.08 — 2026-12-27 14:04 UTC
+## v0.0.09 — 2026-12-27 14:24 UTC
 - Add files via upload
 
-# Changelog — Lunari (Patch v9)
+# Changelog — Lunari (Patch v10)
 
-- **Hero Tanggal Masehi**: Angka tanggal diperbesar (74sp) dan diposisikan lebih turun secara proporsional di tengah kartu; nama bulan (Desember, September, November, dll.) disesuaikan ke 14.5sp dengan ruang kartu kiri sedikit lebih lebar agar tampil penuh tanpa terpotong.
-- **Sinkron Libur Nasional 1× Sebulan**: Interval sinkronisasi otomatis diubah dari 7 hari menjadi 30 hari agar lebih hemat daya dan tidak ada koneksi standby.
-- **Cek Update Otomatis 1× Saat Pertama Dibuka**: Pengecekan otomatis hanya berjalan sekali per sesi aplikasi dibuka; tidak ada koneksi latar belakang di luar itu.
-- **Langsung Install & Changelog Scrollable**: File APK yang sudah terunduh kini bisa langsung dipasang lewat tombol **Install Sekarang** tanpa download ulang 2× (tetap otomatis dibersihkan setelah terpasang atau saat batal/klik Nanti), dan daftar changelog bisa di-scroll dengan rapi.
-- **Perbaikan Compile Kotlin**: Memperbaiki tanda kutip ganda di dalam teks kosong daftar ulang tahun keluarga pada `MainScreen.kt` (error `Unresolved reference: Tambah`).
+- **Floating Ruby Glass Dock**: Panel navigasi bawah diganti menjadi kapsul melayang kaca merah ruby transparan dengan garis tepi emas champagne tipis, tab aktif gradasi emas satin + titik cahaya emas, dan animasi perpindahan halus antar tab. Seluruh daftar diberi ruang gulir ekstra di bawah agar tidak tertutup dock.
+- **Ulang Tahun Imlek Keluarga (Input Masehi)**: Input cukup **Tanggal, Bulan, dan Tahun Masehi** lahir (tanpa bingung tanggal Imlek atau bulan kabisat). Aplikasi otomatis mengonversi ke Imlek Hokkien + Shio, menampilkan pratinjau langsung, dan menghitung perayaan tahunan beserta usia.
+- **Optimasi RAM (Aktif & Latar Belakang)**: Menambahkan LRU cache terbatas (maks. 96 entri) di `LunarHelper` agar tidak membuat ulang objek kalender berulang saat scroll, memisahkan pemindaian agenda agar cache tetap ramping, dan otomatis mengosongkan cache saat `onStop` / `onTrimMemory`.
