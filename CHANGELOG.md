@@ -1,14 +1,12 @@
 # Changelog Lunari
 
-## v0.0.02 — 2026-12-27 11:23 UTC
+## v0.0.03 — 2026-12-27 11:29 UTC
 - Add files via upload
 
 # Changelog
 
-## Patch — Ikon 3D Dinamis 1–31, Mode Gelap Halus, Konverter 2 Arah & Widget 1×1
-- **Ikon Dinamis 3D (1–31)**: Mengganti ikon placeholder dengan 31 aset PNG 3D merah crimson & *champagne gold* yang otomatis berganti mengikuti tanggal Masehi setiap tengah malam.
-- **Ukuran Font Lebih Nyaman**: Memperbesar ukuran teks di Beranda, grid kalender (termasuk sub-angka Imlek), Tong Su, Agenda, Konverter, dan Pengaturan.
-- **Bebas Huruf Mandarin**: Memperluas kamus terjemahan Tong Su (`Yi`/`Ji`) dan GanZhi ke Bahasa Indonesia serta menyaring sisa aksara Hanzi agar tidak pernah muncul mentah di UI.
-- **Mode Gelap Lebih Lembut**: Memperhalus warna latar, kartu, teks ivory, serta aksen merah/emas/hijau agar tidak terlalu kontras di mata.
-- **Konverter 2 Arah Baru**: Desain ulang Konverter dengan tombol tukar arah (`⇅`) Imlek ↔ Masehi, tombol *Hari Ini*, kartu hasil berwarna crimson/emas, dan tombol *Lihat Detail di Beranda*.
-- **Widget Layar Utama 1×1**: Widget info tanggal Imlek Hokkien harian yang otomatis berubah setiap hari dan membuka aplikasi saat diklik.
+## Patch v3 — Libur Nasional Hybrid, Quick Settings Tile, Alarm 08:00/14:00 & Pop-up Agenda Emas
+- **Hari Libur Nasional & Cuti Bersama Indonesia (Hybrid)**: 99% offline instan dari cache lokal, dengan sinkronisasi ringan otomatis seminggu sekali / saat ganti tahun (atau manual di Pengaturan) dari `guangrei/APIHariLibur_V2`.
+- **Quick Settings Tile (Hemat Baterai)**: Tile *Imlek* di panel cepat Android yang otomatis berubah 1× sehari pukul `00:00:05` bersama ikon dinamis `1–31` dan Widget `1×1`, tanpa *background service*.
+- **Opsi Alarm Ce It & Cap Go (08:00 & 14:00)**: Bisa mengaktifkan pengingat pagi `08:00` saja, siang `14:00` saja, atau keduanya secara terpisah.
+- **Pop-up Agenda Penting Latar Emas**: Mengetuk item di *Agenda Penting Mendatang* menampilkan kartu pop-up bergradasi emas berisi penjelasan tradisi/makna, tanggal Masehi & Hokkien, info Shio/Ciong, dan tombol *Lihat di Beranda*.
