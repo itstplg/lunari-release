@@ -1,10 +1,10 @@
 # Changelog Lunari
 
-## v0.0.16 — 2026-12-28 07:19 UTC
+## v0.0.17 — 2026-12-28 09:06 UTC
 - Add files via upload
 
-# Changelog — Patch v17 (Ensiklopedia Sejarah & Tradisi Hari Besar)
+# Changelog — Patch v18 (Edit Ultah, Pencarian Catatan & Pengingat H-1/H-3)
 
-- **Pop-up Detail Hari Besar Jauh Lebih Lengkap:** Saat mengetuk kartu Imlek Hari Besar / Ce It / Cap Go maupun daftar Agenda, pop-up emas kini menampilkan **Sejarah & Asal-Usul**, **Tradisi & Sajian Khas**, **Makna & Doa Utama**, serta **Catatan Budaya**.
-- **Scrollable & Tetap Rapi:** Header badge/countdown dan tombol *Tutup / Lihat Tanggal* tetap terkunci di tempat sementara isi penjelasan dapat digulir halus.
-- **Offline Penuh:** Mencakup 21 perayaan & momen utama (*Imlek/Sin Cia, Thi Kong Se, Cap Go Meh, Cai Shen, Tho Te Kong, 3 Hari Besar Kwan Im, Hian Thian Siang Te, Mak Co, Kwan Kong, Peh Cun, Chit Sik, Chit Gwee/Cioko, Tiong Chiu, Ciu Yang, Cap Ji Gwee Ce Peh, Sang Sin, Ceng Beng, Tang Cek, Lip Chun*, plus *Ce It, Cap Go*, dan *24 Jieqi*).
+- **Edit Ultah Keluarga:** Tombol ikon pensil di samping setiap nama pada *Pengaturan → Ulang Tahun Imlek Keluarga* untuk mengubah nama atau tanggal lahir Masehi tanpa hapus–tambah ulang.
+- **Pencarian Catatan:** Semua catatan pribadi (`DateNoteStore`) kini ikut masuk ke dialog **Ringkasan 1 Tahun**, lengkap dengan chip filter **`Catatan`**, titik biru, dan pencarian kata kunci isi catatan (mendukung catatan lampau maupun mendatang).
+- **Pengingat H-1 & H-3 (Hemat Baterai):** Sakelar **Pengingat H-1 (Besok)** & **Pengingat H-3 (3 Hari Lagi)** di *Pengaturan → Notifikasi* untuk Hari Besar Imlek & Ultah Keluarga—menumpang pada 1 slot alarm pagi `09:00` (`setAndAllowWhileIdle`) sehingga tetap ringan tanpa boros baterai.
