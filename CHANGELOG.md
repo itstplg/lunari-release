@@ -1,10 +1,15 @@
 # Changelog Lunari
 
-## v0.0.17 — 2026-12-28 09:06 UTC
+## v0.0.18 — 2026-12-28 17:31 UTC
 - Add files via upload
 
-# Changelog — Patch v18 (Edit Ultah, Pencarian Catatan & Pengingat H-1/H-3)
+# Changelog — Patch v19 (Optimasi Performa & Background Widget 2×1 24K Gold)
 
-- **Edit Ultah Keluarga:** Tombol ikon pensil di samping setiap nama pada *Pengaturan → Ulang Tahun Imlek Keluarga* untuk mengubah nama atau tanggal lahir Masehi tanpa hapus–tambah ulang.
-- **Pencarian Catatan:** Semua catatan pribadi (`DateNoteStore`) kini ikut masuk ke dialog **Ringkasan 1 Tahun**, lengkap dengan chip filter **`Catatan`**, titik biru, dan pencarian kata kunci isi catatan (mendukung catatan lampau maupun mendatang).
-- **Pengingat H-1 & H-3 (Hemat Baterai):** Sakelar **Pengingat H-1 (Besok)** & **Pengingat H-3 (3 Hari Lagi)** di *Pengaturan → Notifikasi* untuk Hari Besar Imlek & Ultah Keluarga—menumpang pada 1 slot alarm pagi `09:00` (`setAndAllowWhileIdle`) sehingga tetap ringan tanpa boros baterai.
+- **Optimasi RAM & UI Thread (Poin 1 & 2):**
+  - `LunarHelper.getInfoRaw()` ditambahkan agar pemindaian 370 hari di `LunarAlarmScheduler` tidak menimpa cache 96 entri kalender layar utama.
+  - Perhitungan `fullAgenda` (180 hari), `yearAgenda` (365 hari), dan penjadwalan ulang notifikasi di `MainScreen.kt` dipindahkan ke `Dispatchers.Default` agar tombol & animasi tetap mulus tanpa *stutter*.
+  - `DynamicIconManager.scheduleNextMidnight()` tetap memakai `RTC_WAKEUP` agar pergantian ikon tengah malam tidak tertunda.
+- **Latar Widget `2×1` Tanpa Bingkai (Selaras Halaman Utama):**
+  - `widget_bg_gold_right_festival.xml`: Diagonal **24K Imperial Gold Foil** bersih tanpa garis tepi (`#FFF8DC → #F4CB5E → #C68A1E`).
+  - `widget_bg_gold_right.xml` & `widget_bg_ivory_left.xml`: *champagne-gold matte* kalem & *ivory cotton-paper* bersih tanpa bingkai.
+  - Tata letak, ukuran font, dan teks `widget_lunari_2x1.xml` **tidak diubah**.
