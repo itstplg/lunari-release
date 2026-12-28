@@ -1,11 +1,10 @@
 # Changelog Lunari
 
-## v0.0.14 — 2026-12-28 03:25 UTC
+## v0.0.15 — 2026-12-28 03:36 UTC
 - Add files via upload
 
-# Changelog — Patch v15 (Hero 50:50 Premium Matte Foil)
+# Changelog — Patch v16 (Imperial 24K Gold Foil Hari Besar Imlek)
 
-- **Hero 50:50 Quiet Luxury (Tanpa Glass/Blur):** Kedua kartu hero kini dibagi sama rata (`1:1`) bergaya *cotton paper & brushed champagne-gold foil* yang tajam, bersih, dan tanpa efek kabut/orb.
-- **Kartu Kiri (Masehi Rata Kiri):** Layout horizontal klasik (angka `56sp` untuk 1 digit / `50sp` untuk 2 digit agar bulan tidak terpotong di lebar 50%) di atas kertas katun alabaster hangat (`#FFFDF9 → #F4ECE0`) saat hari biasa, dan *matte deep crimson lacquer* saat Minggu/Libur Nasional.
-- **Kartu Kanan (Imlek Satin Foil):** *Brushed champagne-gold* (`#F8E6AE → #D19F3F`) di hari biasa dengan teks `Che Sa` marun, bingkai dalam membulat (`drawRoundRect`), dan aksen sudut *key-fret* tipis minimalis; berubah ke *matte imperial crimson-garnet* berbingkai emas 24K + pil emas saat Hari Besar.
-- **Kompatibilitas Penuh Compose:** Hanya memakai `drawRoundRect` dan `drawLine` standar (tanpa `quadraticTo`).
+- **Hari Besar Imlek Tetap Emas (Tidak Merah):** Kartu Imlek pada Hari Besar (`Imlek/Sin Cia`, `Cap Go Meh`, dll.) tidak lagi berubah merah seperti kartu Masehi Libur, melainkan naik kelas ke **Diagonal 24K Imperial Gold Foil** (gradasi 5-stop miring + cahaya radial halus di belakang angka).
+- **Engraving Mewah di Layar HP:** Bingkai ganda membulat (`drawRoundRect`), sudut *key-fret* ganda warna merah marun-emas, bayangan emboss halus pada angka marun `8E0F1B`, dan pil status **merah marun berbingkai emas 24K**.
+- **Kontras Jelas vs Hari Biasa:** Hari biasa tetap memakai *champagne-gold matte* yang lebih kalem agar perbedaan saat Hari Besar langsung terlihat mewah.
