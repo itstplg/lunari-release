@@ -1,9 +1,10 @@
 # Changelog Lunari
 
-## v0.0.11 — 2026-12-27 15:19 UTC
+## v0.0.12 — 2026-12-28 02:17 UTC
 - Add files via upload
 
-# Changelog — Lunari (Patch v12)
+# Changelog — Lunari (Patch v13)
 
-- **Kembalikan Font Angka Sans-Serif Tegas**: Menghapus `FontFamily.Serif` pada kartu hero Masehi, Imlek, dan Widget `2×1` agar kembali memakai font bold yang lebih tegas, bulat, dan modern seperti versi sebelumnya.
-- **Efek 3D Tactile Lebih Nyata (Plaque Bevel & Gloss)**: Menambahkan bayangan angkat (`elevation 10–14dp`), bingkai *bevel* gradasi diagonal terang-ke-gelap, kilau cahaya *satin sheen* di sudut kiri atas, kedalaman tepi bawah, bayangan timbul pada angka utama, dan efek timbul pada pill status Hari Besar / Ce It / Cap Go.
+- **Sinkronisasi Otomatis Ganti Hari (Ikon & Widget)**: Menambahkan broadcast `DATE_CHANGED`, `TIME_SET`, `TIMEZONE_CHANGED`, dan `MY_PACKAGE_REPLACED` di `AndroidManifest.xml` + `BootReceiver.kt`, sehingga ikon `1–31`, Widget `2×1`, Quick Settings Tile, dan jadwal notifikasi ikut terbarui otomatis meski alarm tengah malam sempat ditunda penghemat baterai Android.
+- **Kartu Hero Cerah & Bersih (Tanpa Efek Gelap)**: Menghapus overlay bayangan hitam/cokelat gelap di bagian bawah kedua kartu hero dan menggantinya dengan gradasi cerah beraksen *shadow* halus di luar kartu agar tetap tampak 3D mengambang namun terang dan bersih.
+- **Tinggi Kartu Hero Kembali Kompak**: Menyelaraskan kembali padding dan ukuran angka (`68sp` Masehi / `48sp` Imlek Sans-Serif bold) sehingga tinggi kartu hero kembali proporsional seperti semula.
