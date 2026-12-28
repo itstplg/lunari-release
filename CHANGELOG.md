@@ -1,10 +1,10 @@
 # Changelog Lunari
 
-## v0.0.15 — 2026-12-28 03:36 UTC
+## v0.0.16 — 2026-12-28 07:19 UTC
 - Add files via upload
 
-# Changelog — Patch v16 (Imperial 24K Gold Foil Hari Besar Imlek)
+# Changelog — Patch v17 (Ensiklopedia Sejarah & Tradisi Hari Besar)
 
-- **Hari Besar Imlek Tetap Emas (Tidak Merah):** Kartu Imlek pada Hari Besar (`Imlek/Sin Cia`, `Cap Go Meh`, dll.) tidak lagi berubah merah seperti kartu Masehi Libur, melainkan naik kelas ke **Diagonal 24K Imperial Gold Foil** (gradasi 5-stop miring + cahaya radial halus di belakang angka).
-- **Engraving Mewah di Layar HP:** Bingkai ganda membulat (`drawRoundRect`), sudut *key-fret* ganda warna merah marun-emas, bayangan emboss halus pada angka marun `8E0F1B`, dan pil status **merah marun berbingkai emas 24K**.
-- **Kontras Jelas vs Hari Biasa:** Hari biasa tetap memakai *champagne-gold matte* yang lebih kalem agar perbedaan saat Hari Besar langsung terlihat mewah.
+- **Pop-up Detail Hari Besar Jauh Lebih Lengkap:** Saat mengetuk kartu Imlek Hari Besar / Ce It / Cap Go maupun daftar Agenda, pop-up emas kini menampilkan **Sejarah & Asal-Usul**, **Tradisi & Sajian Khas**, **Makna & Doa Utama**, serta **Catatan Budaya**.
+- **Scrollable & Tetap Rapi:** Header badge/countdown dan tombol *Tutup / Lihat Tanggal* tetap terkunci di tempat sementara isi penjelasan dapat digulir halus.
+- **Offline Penuh:** Mencakup 21 perayaan & momen utama (*Imlek/Sin Cia, Thi Kong Se, Cap Go Meh, Cai Shen, Tho Te Kong, 3 Hari Besar Kwan Im, Hian Thian Siang Te, Mak Co, Kwan Kong, Peh Cun, Chit Sik, Chit Gwee/Cioko, Tiong Chiu, Ciu Yang, Cap Ji Gwee Ce Peh, Sang Sin, Ceng Beng, Tang Cek, Lip Chun*, plus *Ce It, Cap Go*, dan *24 Jieqi*).
