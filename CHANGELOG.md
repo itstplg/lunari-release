@@ -1,10 +1,11 @@
 # Changelog Lunari
 
-## v0.0.12 — 2026-12-28 02:17 UTC
+## v0.0.13 — 2026-12-28 02:48 UTC
 - Add files via upload
 
-# Changelog — Lunari (Patch v13)
+# Changelog — Patch v14 (50:50 True Glassmorphic Hero)
 
-- **Sinkronisasi Otomatis Ganti Hari (Ikon & Widget)**: Menambahkan broadcast `DATE_CHANGED`, `TIME_SET`, `TIMEZONE_CHANGED`, dan `MY_PACKAGE_REPLACED` di `AndroidManifest.xml` + `BootReceiver.kt`, sehingga ikon `1–31`, Widget `2×1`, Quick Settings Tile, dan jadwal notifikasi ikut terbarui otomatis meski alarm tengah malam sempat ditunda penghemat baterai Android.
-- **Kartu Hero Cerah & Bersih (Tanpa Efek Gelap)**: Menghapus overlay bayangan hitam/cokelat gelap di bagian bawah kedua kartu hero dan menggantinya dengan gradasi cerah beraksen *shadow* halus di luar kartu agar tetap tampak 3D mengambang namun terang dan bersih.
-- **Tinggi Kartu Hero Kembali Kompak**: Menyelaraskan kembali padding dan ukuran angka (`68sp` Masehi / `48sp` Imlek Sans-Serif bold) sehingga tinggi kartu hero kembali proporsional seperti semula.
+- **Hero 50:50 Simetris:** Kartu Masehi dan Imlek kini dibagi sama rata (`1:1`) dengan tata letak rata tengah, sehingga angka 1 digit maupun 2 digit selalu presisi di tengah tanpa terpotong.
+- **True Translucent Glassmorphic di Kedua Kartu:** Tambahan ambient glowing orbs ruby-emas di belakang kartu agar efek kaca transparan terlihat nyata di Jetpack Compose.
+- **Kartu Kiri (Masehi):** Kaca buram pearl-smoky transparan di hari biasa/Cuti Bersama, berubah ke kaca ruby transparan saat Minggu/Libur Nasional, lengkap dengan bingkai dalam membulat.
+- **Kartu Kanan (Imlek Mewah):** Kaca cair champagne-gold transparan, motif awan etched tipis, bingkai dalam membulat (`drawRoundRect`) di semua hari, tipografi Sans-Serif bold seimbang (`56sp`), dan pil status kaca beveled (`Hari Biasa` / `Ce It` / `Hari Besar`).
