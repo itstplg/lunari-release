@@ -1,11 +1,11 @@
 # Changelog Lunari
 
-## v0.0.13 — 2026-12-28 02:48 UTC
+## v0.0.14 — 2026-12-28 03:25 UTC
 - Add files via upload
 
-# Changelog — Patch v14 (50:50 True Glassmorphic Hero)
+# Changelog — Patch v15 (Hero 50:50 Premium Matte Foil)
 
-- **Hero 50:50 Simetris:** Kartu Masehi dan Imlek kini dibagi sama rata (`1:1`) dengan tata letak rata tengah, sehingga angka 1 digit maupun 2 digit selalu presisi di tengah tanpa terpotong.
-- **True Translucent Glassmorphic di Kedua Kartu:** Tambahan ambient glowing orbs ruby-emas di belakang kartu agar efek kaca transparan terlihat nyata di Jetpack Compose.
-- **Kartu Kiri (Masehi):** Kaca buram pearl-smoky transparan di hari biasa/Cuti Bersama, berubah ke kaca ruby transparan saat Minggu/Libur Nasional, lengkap dengan bingkai dalam membulat.
-- **Kartu Kanan (Imlek Mewah):** Kaca cair champagne-gold transparan, motif awan etched tipis, bingkai dalam membulat (`drawRoundRect`) di semua hari, tipografi Sans-Serif bold seimbang (`56sp`), dan pil status kaca beveled (`Hari Biasa` / `Ce It` / `Hari Besar`).
+- **Hero 50:50 Quiet Luxury (Tanpa Glass/Blur):** Kedua kartu hero kini dibagi sama rata (`1:1`) bergaya *cotton paper & brushed champagne-gold foil* yang tajam, bersih, dan tanpa efek kabut/orb.
+- **Kartu Kiri (Masehi Rata Kiri):** Layout horizontal klasik (angka `56sp` untuk 1 digit / `50sp` untuk 2 digit agar bulan tidak terpotong di lebar 50%) di atas kertas katun alabaster hangat (`#FFFDF9 → #F4ECE0`) saat hari biasa, dan *matte deep crimson lacquer* saat Minggu/Libur Nasional.
+- **Kartu Kanan (Imlek Satin Foil):** *Brushed champagne-gold* (`#F8E6AE → #D19F3F`) di hari biasa dengan teks `Che Sa` marun, bingkai dalam membulat (`drawRoundRect`), dan aksen sudut *key-fret* tipis minimalis; berubah ke *matte imperial crimson-garnet* berbingkai emas 24K + pil emas saat Hari Besar.
+- **Kompatibilitas Penuh Compose:** Hanya memakai `drawRoundRect` dan `drawLine` standar (tanpa `quadraticTo`).
